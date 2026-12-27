@@ -1,0 +1,27 @@
+AMAZON ML SUMMER SCHOOL 2026
+WEEK 1 - BASELINE RESULTS
+
+1. Python Basics: 5/5
+2. Logical Reasoning: 5/5
+3. Data Literacy: 4/5
+
+Total Score: 14/15
+
+Topics assessed:
+- Python fundamentals
+- Logical reasoning
+- Data interpretation
+- Dataset concepts
+- Basic data visualization
+
+Tools verified:
+- Python 3.13.15
+- Git 2.55.0
+- Jupyter Notebook 7.7.0
+
+Learning progress:
+- Practised variables and data types
+- Practised input and output
+- Learned conditional statements
+- Practised for and while loops
+- Completed five Python exercises
